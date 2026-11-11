@@ -6,4 +6,5 @@ Changelog
 
 - Upgraded appy tu 1.0.22
   [sgeulette]
-
+- Added products-plonehotfix20261110
+  [sgeulette]
