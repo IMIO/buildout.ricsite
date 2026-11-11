@@ -1,0 +1,9 @@
+Changelog
+=========
+
+4.0.1 (unreleased)
+------------------
+
+- Upgraded appy tu 1.0.22
+  [sgeulette]
+
